@@ -3,10 +3,8 @@
 
 ## Checklist
 
-- [ ] Update version
-- `package.json`
-- `src-tauri/tauri.conf.json`
-- `src-tauri/Cargo.toml`
+- [ ] Ensure `.env` file
+- [ ] Update version (`package.json`, `src-tauri/tauri.conf.json`, `src-tauri/Cargo.toml`)
 
 ## Build and publish
 
