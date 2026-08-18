@@ -1,6 +1,8 @@
 
 # Release
 
+> **This page is only for maintainers**
+
 ## Checklist
 
 - [ ] Ensure `.env` file
