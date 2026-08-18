@@ -9,6 +9,12 @@
 ## Build and publish
 
 ```sh
+# pull lastest code
+git pull
+
+# install & update packages
+npm install
+
 # build
 npm run release:build
 
